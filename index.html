@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Portfolio</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <nav>
+    <h2 class="logo">Portfolio</h2>
+
+    <div class="hamburger" id="hamburger">
+        ☰
+    </div>
+
+    <ul id="navLinks">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#contact">Contact</a></li>
+    </ul>
+
+    <button id="themeBtn">🌙</button>
+</nav>
+    </header>
+
+    <section id="home" class="hero">
+        <h1>Hello, I'm Eddie</h1>
+        <p>Information Technology Student & Web Developer</p>
+        <button onclick="scrollToSection('projects')">
+            View Projects
+        </button>
+    </section>
+
+    <section id="about">
+        <h2>About Me</h2>
+        <p>
+            I am a 300-level Information Technology student
+            passionate about Web Development, UI/UX Design,
+            and creating modern digital solutions.
+        </p>
+    </section>
+
+    <section id="skills">
+        <h2>Skills</h2>
+
+        <div class="skill-container">
+            <div class="card">HTML</div>
+            <div class="card">CSS</div>
+            <div class="card">JavaScript</div>
+            <div class="card">WordPress</div>
+            <div class="card">UI/UX Design</div>
+        </div>
+    </section>
+
+    <section id="projects">
+        <h2>Projects</h2>
+
+        <div class="project-container">
+            <div class="project">
+                <h3>E-Commerce Website</h3>
+                <p>Online shopping platform.</p>
+            </div>
+
+            <div class="project">
+                <h3>School Portal</h3>
+                <p>Student management system.</p>
+            </div>
+
+            <div class="project">
+                <h3>Weather App</h3>
+                <p>Displays live weather updates.</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact">
+        <h2>Contact Me</h2>
+
+        <form id="contactForm">
+            <input type="text" placeholder="Your Name" required>
+
+            <input type="email" placeholder="Your Email" required>
+
+            <textarea placeholder="Your Message"></textarea>
+
+            <button type="submit">Send Message</button>
+        </form>
+    </section>
+
+    <footer>
+        <p>© 2026 Eddie's Portfolio</p>
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
